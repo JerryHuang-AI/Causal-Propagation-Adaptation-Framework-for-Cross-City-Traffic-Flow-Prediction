@@ -1,0 +1,14 @@
+# Dataset
+data/
+
+# Models
+*.pth
+*.pt
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
